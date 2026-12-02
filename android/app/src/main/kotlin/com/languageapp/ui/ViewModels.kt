@@ -29,6 +29,10 @@ object AppViewModels {
         initializer { HomeViewModel(repo()) }
         initializer { PathViewModel(repo()) }
         initializer { WeaknessViewModel(repo()) }
+        initializer {
+            val app = this[APPLICATION_KEY] as LanguageApplication
+            AlarmViewModel(app.container.reminderStore, app.container.alarmScheduler, app)
+        }
     }
 
     fun quizFactory(language: Language) = viewModelFactory {
@@ -188,4 +192,35 @@ class WeaknessViewModel(repo: LearningRepository) : ViewModel() {
     val sources: StateFlow<List<String>> = repo.observePacks(Language.EN)
         .combine(repo.observeStates()) { packs, _ -> packs.map { it.title } }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+}
+
+// ---------------- 알람 ----------------
+
+class AlarmViewModel(
+    private val store: com.languageapp.alarm.ReminderStore,
+    private val scheduler: com.languageapp.alarm.AlarmScheduler,
+    private val app: android.app.Application,
+) : ViewModel() {
+    val reminders = store.reminders
+
+    fun canScheduleExact() = scheduler.canScheduleExact()
+
+    fun canPostNotifications() = com.languageapp.alarm.StudyNotifier.canPost(app)
+
+    fun add(hour: Int, minute: Int, days: Set<Int>, language: Language) {
+        val reminder = com.languageapp.core.model.Reminder(store.nextId(), hour, minute, days, language)
+        store.upsert(reminder)
+        scheduler.schedule(reminder)
+    }
+
+    fun setEnabled(reminder: com.languageapp.core.model.Reminder, enabled: Boolean) {
+        val updated = reminder.copy(enabled = enabled)
+        store.upsert(updated)
+        scheduler.schedule(updated) // enabled=false면 취소만 돼요
+    }
+
+    fun delete(reminder: com.languageapp.core.model.Reminder) {
+        scheduler.cancel(reminder.id)
+        store.delete(reminder.id)
+    }
 }
