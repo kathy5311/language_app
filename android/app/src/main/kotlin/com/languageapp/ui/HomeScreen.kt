@@ -44,6 +44,8 @@ fun HomeScreen(
     onStartQuiz: (Language) -> Unit,
     onOpenPath: () -> Unit,
     onOpenWeakness: () -> Unit,
+    onOpenAlarm: () -> Unit,
+    alarmSummary: String,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val accent = AppColors.accent(language)
@@ -130,6 +132,14 @@ fun HomeScreen(
             mark = "A",
             markColor = AppColors.English,
             onClick = onOpenWeakness,
+        )
+        MenuCard(
+            title = "알람 설정",
+            subtitle = alarmSummary,
+            tint = Color(0xFFEEF0F3),
+            mark = "알",
+            markColor = Color(0xFF3B414C),
+            onClick = onOpenAlarm,
         )
     }
 }

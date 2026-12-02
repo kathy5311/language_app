@@ -1,6 +1,8 @@
 package com.languageapp
 
 import android.content.Context
+import com.languageapp.alarm.AlarmScheduler
+import com.languageapp.alarm.ReminderStore
 import com.languageapp.data.AppDatabase
 import com.languageapp.data.LearningRepository
 
@@ -11,4 +13,6 @@ import com.languageapp.data.LearningRepository
 class AppContainer(context: Context) {
     private val database = AppDatabase.create(context)
     val repository = LearningRepository(database, context.assets)
+    val reminderStore = ReminderStore(context)
+    val alarmScheduler = AlarmScheduler(context)
 }
