@@ -1,0 +1,208 @@
+{
+  "id": "en-sample-v1",
+  "language": "en",
+  "title": "영어 예시 묶음 (링글 연동 전)",
+  "createdAt": "2026-12-02",
+  "source": "sample",
+  "weaknesses": [
+    {
+      "id": "w-lookforward",
+      "category": "grammar",
+      "title": "look forward to + -ing",
+      "wrong": "I'm looking forward to meet you.",
+      "right": "I'm looking forward to meeting you.",
+      "count": 1
+    },
+    {
+      "id": "w-discuss",
+      "category": "vocabulary",
+      "title": "discuss 뒤에 about 쓰지 않기",
+      "wrong": "Let's discuss about the plan.",
+      "right": "Let's discuss the plan.",
+      "count": 1
+    },
+    {
+      "id": "w-article-weekend",
+      "category": "grammar",
+      "title": "관사: on the weekend",
+      "wrong": "I went hiking on weekend.",
+      "right": "I went hiking on the weekend.",
+      "count": 1
+    },
+    {
+      "id": "w-fun",
+      "category": "expression",
+      "title": "fun은 very가 아니라 a lot of",
+      "wrong": "It was very fun.",
+      "right": "It was a lot of fun.",
+      "count": 1
+    },
+    {
+      "id": "w-married",
+      "category": "grammar",
+      "title": "married to (with 아님)",
+      "wrong": "She is married with a doctor.",
+      "right": "She is married to a doctor.",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "en-lf-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm looking forward to ___ you next week.",
+      "choices": [
+        "meet",
+        "meeting",
+        "to meet",
+        "met"
+      ],
+      "answer": "meeting",
+      "explanation": "look forward to의 to는 전치사라서 뒤에 -ing가 와요.",
+      "weaknessId": "w-lookforward"
+    },
+    {
+      "id": "en-lf-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "We look forward to hear from you.",
+      "choices": [
+        "We look forward to hearing from you.",
+        "We look forward hearing from you.",
+        "We look forward to heard from you.",
+        "We are look forward to hear from you."
+      ],
+      "answer": "We look forward to hearing from you.",
+      "explanation": "look forward to + -ing: hearing",
+      "weaknessId": "w-lookforward"
+    },
+    {
+      "id": "en-lf-3",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "이번 주말 여행이 정말 기대돼요.",
+      "modelAnswer": "I'm really looking forward to the trip this weekend.",
+      "checklist": [
+        "look forward to 뒤에 명사나 -ing를 썼나요?",
+        "this weekend 앞에 전치사를 붙이지 않았나요?"
+      ],
+      "weaknessId": "w-lookforward"
+    },
+    {
+      "id": "en-ds-1",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "We need to discuss about the budget.",
+      "choices": [
+        "We need to discuss the budget.",
+        "We need to discuss on the budget.",
+        "We need discussing the budget.",
+        "We need to discussion the budget."
+      ],
+      "answer": "We need to discuss the budget.",
+      "explanation": "discuss는 타동사라서 about 없이 바로 목적어가 와요. (talk about은 OK)",
+      "weaknessId": "w-discuss"
+    },
+    {
+      "id": "en-ds-2",
+      "type": "choice",
+      "prompt": "자연스러운 문장을 고르세요",
+      "choices": [
+        "Let's talk about it tomorrow.",
+        "Let's discuss about it tomorrow.",
+        "Let's discuss it about tomorrow.",
+        "Let's talk it tomorrow."
+      ],
+      "answer": "Let's talk about it tomorrow.",
+      "explanation": "talk about / discuss (about 없이)",
+      "weaknessId": "w-discuss"
+    },
+    {
+      "id": "en-ar-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "What did you do ___ weekend?",
+      "choices": [
+        "on the",
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": "on the",
+      "explanation": "주말 하나를 가리킬 때 on the weekend / this weekend.",
+      "weaknessId": "w-article-weekend"
+    },
+    {
+      "id": "en-ar-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "I usually stay home on weekend.",
+      "choices": [
+        "I usually stay home on the weekend.",
+        "I usually stay home in weekend.",
+        "I usually stay home at weekend.",
+        "I usually stay the home on weekend."
+      ],
+      "answer": "I usually stay home on the weekend.",
+      "explanation": "on the weekend (미국식) / on weekends",
+      "weaknessId": "w-article-weekend"
+    },
+    {
+      "id": "en-fn-1",
+      "type": "choice",
+      "prompt": "가장 자연스러운 표현은?",
+      "choices": [
+        "It was a lot of fun.",
+        "It was very fun.",
+        "It was much fun.",
+        "It was so much funny."
+      ],
+      "answer": "It was a lot of fun.",
+      "explanation": "fun은 명사로 a lot of fun / so much fun이 자연스러워요.",
+      "weaknessId": "w-fun"
+    },
+    {
+      "id": "en-fn-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "The party was very fun.",
+      "choices": [
+        "The party was a lot of fun.",
+        "The party was very funny.",
+        "The party was much fun.",
+        "The party was fun very."
+      ],
+      "answer": "The party was a lot of fun.",
+      "explanation": "funny는 '웃긴'이라 뜻이 달라져요.",
+      "weaknessId": "w-fun"
+    },
+    {
+      "id": "en-mr-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "He has been married ___ her for ten years.",
+      "choices": [
+        "to",
+        "with",
+        "for",
+        "by"
+      ],
+      "answer": "to",
+      "explanation": "be married to 사람",
+      "weaknessId": "w-married"
+    },
+    {
+      "id": "en-mr-2",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "제 언니는 선생님과 결혼했어요.",
+      "modelAnswer": "My sister is married to a teacher.",
+      "checklist": [
+        "married to를 썼나요?",
+        "a teacher처럼 관사를 넣었나요?"
+      ],
+      "weaknessId": "w-married"
+    }
+  ]
+}

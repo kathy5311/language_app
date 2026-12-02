@@ -1,0 +1,1092 @@
+{
+  "id": "ja-starter-v1",
+  "language": "ja",
+  "title": "일본어 입문: 히라가나와 인사",
+  "createdAt": "2026-12-02",
+  "source": "curriculum",
+  "units": [
+    {
+      "id": "ja-u1",
+      "order": 1,
+      "title": "히라가나 1",
+      "sample": "あ い う え お",
+      "lessons": [
+        {
+          "id": "ja-l1",
+          "order": 1,
+          "title": "あ행"
+        },
+        {
+          "id": "ja-l2",
+          "order": 2,
+          "title": "か행"
+        },
+        {
+          "id": "ja-l3",
+          "order": 3,
+          "title": "さ행"
+        }
+      ]
+    },
+    {
+      "id": "ja-u2",
+      "order": 2,
+      "title": "히라가나 2",
+      "sample": "た な は",
+      "lessons": [
+        {
+          "id": "ja-l4",
+          "order": 4,
+          "title": "た행"
+        },
+        {
+          "id": "ja-l5",
+          "order": 5,
+          "title": "な행"
+        },
+        {
+          "id": "ja-l6",
+          "order": 6,
+          "title": "は행"
+        }
+      ]
+    },
+    {
+      "id": "ja-u3",
+      "order": 3,
+      "title": "인사와 자기소개",
+      "sample": "はじめまして。よろしく おねがいします。",
+      "lessons": [
+        {
+          "id": "ja-l7",
+          "order": 7,
+          "title": "기본 인사"
+        },
+        {
+          "id": "ja-l8",
+          "order": 8,
+          "title": "자기소개"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ja-l1-a-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "あ",
+      "choices": [
+        "a",
+        "i",
+        "u",
+        "e"
+      ],
+      "answer": "a",
+      "explanation": "あ는 'a'로 읽어요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-a-pick",
+      "type": "choice",
+      "prompt": "'a'로 읽는 글자를 고르세요",
+      "choices": [
+        "い",
+        "う",
+        "え",
+        "あ"
+      ],
+      "answer": "あ",
+      "explanation": "'a'는 あ예요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-i-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "い",
+      "choices": [
+        "u",
+        "e",
+        "o",
+        "i"
+      ],
+      "answer": "i",
+      "explanation": "い는 'i'로 읽어요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-i-pick",
+      "type": "choice",
+      "prompt": "'i'로 읽는 글자를 고르세요",
+      "choices": [
+        "え",
+        "お",
+        "い",
+        "う"
+      ],
+      "answer": "い",
+      "explanation": "'i'는 い예요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-u-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "う",
+      "choices": [
+        "o",
+        "a",
+        "u",
+        "e"
+      ],
+      "answer": "u",
+      "explanation": "う는 'u'로 읽어요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-u-pick",
+      "type": "choice",
+      "prompt": "'u'로 읽는 글자를 고르세요",
+      "choices": [
+        "あ",
+        "う",
+        "え",
+        "お"
+      ],
+      "answer": "う",
+      "explanation": "'u'는 う예요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-e-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "え",
+      "choices": [
+        "i",
+        "e",
+        "o",
+        "a"
+      ],
+      "answer": "e",
+      "explanation": "え는 'e'로 읽어요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-e-pick",
+      "type": "choice",
+      "prompt": "'e'로 읽는 글자를 고르세요",
+      "choices": [
+        "え",
+        "お",
+        "あ",
+        "い"
+      ],
+      "answer": "え",
+      "explanation": "'e'는 え예요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-o-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "お",
+      "choices": [
+        "o",
+        "a",
+        "i",
+        "u"
+      ],
+      "answer": "o",
+      "explanation": "お는 'o'로 읽어요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l1-o-pick",
+      "type": "choice",
+      "prompt": "'o'로 읽는 글자를 고르세요",
+      "choices": [
+        "あ",
+        "い",
+        "う",
+        "お"
+      ],
+      "answer": "お",
+      "explanation": "'o'는 お예요.",
+      "lessonId": "ja-l1"
+    },
+    {
+      "id": "ja-l2-ka-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "か",
+      "choices": [
+        "ka",
+        "ki",
+        "ku",
+        "ke"
+      ],
+      "answer": "ka",
+      "explanation": "か는 'ka'로 읽어요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ka-pick",
+      "type": "choice",
+      "prompt": "'ka'로 읽는 글자를 고르세요",
+      "choices": [
+        "き",
+        "く",
+        "け",
+        "か"
+      ],
+      "answer": "か",
+      "explanation": "'ka'는 か예요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ki-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "き",
+      "choices": [
+        "ku",
+        "ke",
+        "ko",
+        "ki"
+      ],
+      "answer": "ki",
+      "explanation": "き는 'ki'로 읽어요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ki-pick",
+      "type": "choice",
+      "prompt": "'ki'로 읽는 글자를 고르세요",
+      "choices": [
+        "け",
+        "こ",
+        "き",
+        "く"
+      ],
+      "answer": "き",
+      "explanation": "'ki'는 き예요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ku-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "く",
+      "choices": [
+        "ko",
+        "ka",
+        "ku",
+        "ke"
+      ],
+      "answer": "ku",
+      "explanation": "く는 'ku'로 읽어요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ku-pick",
+      "type": "choice",
+      "prompt": "'ku'로 읽는 글자를 고르세요",
+      "choices": [
+        "か",
+        "く",
+        "け",
+        "こ"
+      ],
+      "answer": "く",
+      "explanation": "'ku'는 く예요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ke-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "け",
+      "choices": [
+        "ki",
+        "ke",
+        "ko",
+        "ka"
+      ],
+      "answer": "ke",
+      "explanation": "け는 'ke'로 읽어요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ke-pick",
+      "type": "choice",
+      "prompt": "'ke'로 읽는 글자를 고르세요",
+      "choices": [
+        "け",
+        "こ",
+        "か",
+        "き"
+      ],
+      "answer": "け",
+      "explanation": "'ke'는 け예요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ko-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "こ",
+      "choices": [
+        "ko",
+        "ka",
+        "ki",
+        "ku"
+      ],
+      "answer": "ko",
+      "explanation": "こ는 'ko'로 읽어요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l2-ko-pick",
+      "type": "choice",
+      "prompt": "'ko'로 읽는 글자를 고르세요",
+      "choices": [
+        "か",
+        "き",
+        "く",
+        "こ"
+      ],
+      "answer": "こ",
+      "explanation": "'ko'는 こ예요.",
+      "lessonId": "ja-l2"
+    },
+    {
+      "id": "ja-l3-sa-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "さ",
+      "choices": [
+        "sa",
+        "shi",
+        "su",
+        "se"
+      ],
+      "answer": "sa",
+      "explanation": "さ는 'sa'로 읽어요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-sa-pick",
+      "type": "choice",
+      "prompt": "'sa'로 읽는 글자를 고르세요",
+      "choices": [
+        "し",
+        "す",
+        "せ",
+        "さ"
+      ],
+      "answer": "さ",
+      "explanation": "'sa'는 さ예요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-shi-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "し",
+      "choices": [
+        "su",
+        "se",
+        "so",
+        "shi"
+      ],
+      "answer": "shi",
+      "explanation": "し는 'shi'로 읽어요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-shi-pick",
+      "type": "choice",
+      "prompt": "'shi'로 읽는 글자를 고르세요",
+      "choices": [
+        "せ",
+        "そ",
+        "し",
+        "す"
+      ],
+      "answer": "し",
+      "explanation": "'shi'는 し예요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-su-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "す",
+      "choices": [
+        "so",
+        "sa",
+        "su",
+        "se"
+      ],
+      "answer": "su",
+      "explanation": "す는 'su'로 읽어요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-su-pick",
+      "type": "choice",
+      "prompt": "'su'로 읽는 글자를 고르세요",
+      "choices": [
+        "さ",
+        "す",
+        "せ",
+        "そ"
+      ],
+      "answer": "す",
+      "explanation": "'su'는 す예요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-se-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "せ",
+      "choices": [
+        "shi",
+        "se",
+        "so",
+        "sa"
+      ],
+      "answer": "se",
+      "explanation": "せ는 'se'로 읽어요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-se-pick",
+      "type": "choice",
+      "prompt": "'se'로 읽는 글자를 고르세요",
+      "choices": [
+        "せ",
+        "そ",
+        "さ",
+        "し"
+      ],
+      "answer": "せ",
+      "explanation": "'se'는 せ예요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-so-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "そ",
+      "choices": [
+        "so",
+        "sa",
+        "shi",
+        "su"
+      ],
+      "answer": "so",
+      "explanation": "そ는 'so'로 읽어요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l3-so-pick",
+      "type": "choice",
+      "prompt": "'so'로 읽는 글자를 고르세요",
+      "choices": [
+        "さ",
+        "し",
+        "す",
+        "そ"
+      ],
+      "answer": "そ",
+      "explanation": "'so'는 そ예요.",
+      "lessonId": "ja-l3"
+    },
+    {
+      "id": "ja-l4-ta-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "た",
+      "choices": [
+        "ta",
+        "chi",
+        "tsu",
+        "te"
+      ],
+      "answer": "ta",
+      "explanation": "た는 'ta'로 읽어요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-ta-pick",
+      "type": "choice",
+      "prompt": "'ta'로 읽는 글자를 고르세요",
+      "choices": [
+        "ち",
+        "つ",
+        "て",
+        "た"
+      ],
+      "answer": "た",
+      "explanation": "'ta'는 た예요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-chi-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "ち",
+      "choices": [
+        "tsu",
+        "te",
+        "to",
+        "chi"
+      ],
+      "answer": "chi",
+      "explanation": "ち는 'chi'로 읽어요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-chi-pick",
+      "type": "choice",
+      "prompt": "'chi'로 읽는 글자를 고르세요",
+      "choices": [
+        "て",
+        "と",
+        "ち",
+        "つ"
+      ],
+      "answer": "ち",
+      "explanation": "'chi'는 ち예요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-tsu-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "つ",
+      "choices": [
+        "to",
+        "ta",
+        "tsu",
+        "te"
+      ],
+      "answer": "tsu",
+      "explanation": "つ는 'tsu'로 읽어요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-tsu-pick",
+      "type": "choice",
+      "prompt": "'tsu'로 읽는 글자를 고르세요",
+      "choices": [
+        "た",
+        "つ",
+        "て",
+        "と"
+      ],
+      "answer": "つ",
+      "explanation": "'tsu'는 つ예요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-te-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "て",
+      "choices": [
+        "chi",
+        "te",
+        "to",
+        "ta"
+      ],
+      "answer": "te",
+      "explanation": "て는 'te'로 읽어요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-te-pick",
+      "type": "choice",
+      "prompt": "'te'로 읽는 글자를 고르세요",
+      "choices": [
+        "て",
+        "と",
+        "た",
+        "ち"
+      ],
+      "answer": "て",
+      "explanation": "'te'는 て예요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-to-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "と",
+      "choices": [
+        "to",
+        "ta",
+        "chi",
+        "tsu"
+      ],
+      "answer": "to",
+      "explanation": "と는 'to'로 읽어요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l4-to-pick",
+      "type": "choice",
+      "prompt": "'to'로 읽는 글자를 고르세요",
+      "choices": [
+        "た",
+        "ち",
+        "つ",
+        "と"
+      ],
+      "answer": "と",
+      "explanation": "'to'는 と예요.",
+      "lessonId": "ja-l4"
+    },
+    {
+      "id": "ja-l5-na-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "な",
+      "choices": [
+        "na",
+        "ni",
+        "nu",
+        "ne"
+      ],
+      "answer": "na",
+      "explanation": "な는 'na'로 읽어요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-na-pick",
+      "type": "choice",
+      "prompt": "'na'로 읽는 글자를 고르세요",
+      "choices": [
+        "に",
+        "ぬ",
+        "ね",
+        "な"
+      ],
+      "answer": "な",
+      "explanation": "'na'는 な예요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-ni-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "に",
+      "choices": [
+        "nu",
+        "ne",
+        "no",
+        "ni"
+      ],
+      "answer": "ni",
+      "explanation": "に는 'ni'로 읽어요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-ni-pick",
+      "type": "choice",
+      "prompt": "'ni'로 읽는 글자를 고르세요",
+      "choices": [
+        "ね",
+        "の",
+        "に",
+        "ぬ"
+      ],
+      "answer": "に",
+      "explanation": "'ni'는 に예요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-nu-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "ぬ",
+      "choices": [
+        "no",
+        "na",
+        "nu",
+        "ne"
+      ],
+      "answer": "nu",
+      "explanation": "ぬ는 'nu'로 읽어요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-nu-pick",
+      "type": "choice",
+      "prompt": "'nu'로 읽는 글자를 고르세요",
+      "choices": [
+        "な",
+        "ぬ",
+        "ね",
+        "の"
+      ],
+      "answer": "ぬ",
+      "explanation": "'nu'는 ぬ예요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-ne-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "ね",
+      "choices": [
+        "ni",
+        "ne",
+        "no",
+        "na"
+      ],
+      "answer": "ne",
+      "explanation": "ね는 'ne'로 읽어요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-ne-pick",
+      "type": "choice",
+      "prompt": "'ne'로 읽는 글자를 고르세요",
+      "choices": [
+        "ね",
+        "の",
+        "な",
+        "に"
+      ],
+      "answer": "ね",
+      "explanation": "'ne'는 ね예요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-no-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "の",
+      "choices": [
+        "no",
+        "na",
+        "ni",
+        "nu"
+      ],
+      "answer": "no",
+      "explanation": "の는 'no'로 읽어요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l5-no-pick",
+      "type": "choice",
+      "prompt": "'no'로 읽는 글자를 고르세요",
+      "choices": [
+        "な",
+        "に",
+        "ぬ",
+        "の"
+      ],
+      "answer": "の",
+      "explanation": "'no'는 の예요.",
+      "lessonId": "ja-l5"
+    },
+    {
+      "id": "ja-l6-ha-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "は",
+      "choices": [
+        "ha",
+        "hi",
+        "fu",
+        "he"
+      ],
+      "answer": "ha",
+      "explanation": "は는 'ha'로 읽어요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-ha-pick",
+      "type": "choice",
+      "prompt": "'ha'로 읽는 글자를 고르세요",
+      "choices": [
+        "ひ",
+        "ふ",
+        "へ",
+        "は"
+      ],
+      "answer": "は",
+      "explanation": "'ha'는 は예요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-hi-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "ひ",
+      "choices": [
+        "fu",
+        "he",
+        "ho",
+        "hi"
+      ],
+      "answer": "hi",
+      "explanation": "ひ는 'hi'로 읽어요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-hi-pick",
+      "type": "choice",
+      "prompt": "'hi'로 읽는 글자를 고르세요",
+      "choices": [
+        "へ",
+        "ほ",
+        "ひ",
+        "ふ"
+      ],
+      "answer": "ひ",
+      "explanation": "'hi'는 ひ예요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-fu-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "ふ",
+      "choices": [
+        "ho",
+        "ha",
+        "fu",
+        "he"
+      ],
+      "answer": "fu",
+      "explanation": "ふ는 'fu'로 읽어요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-fu-pick",
+      "type": "choice",
+      "prompt": "'fu'로 읽는 글자를 고르세요",
+      "choices": [
+        "は",
+        "ふ",
+        "へ",
+        "ほ"
+      ],
+      "answer": "ふ",
+      "explanation": "'fu'는 ふ예요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-he-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "へ",
+      "choices": [
+        "hi",
+        "he",
+        "ho",
+        "ha"
+      ],
+      "answer": "he",
+      "explanation": "へ는 'he'로 읽어요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-he-pick",
+      "type": "choice",
+      "prompt": "'he'로 읽는 글자를 고르세요",
+      "choices": [
+        "へ",
+        "ほ",
+        "は",
+        "ひ"
+      ],
+      "answer": "へ",
+      "explanation": "'he'는 へ예요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-ho-read",
+      "type": "choice",
+      "prompt": "이 글자는 어떻게 읽을까요?",
+      "sentence": "ほ",
+      "choices": [
+        "ho",
+        "ha",
+        "hi",
+        "fu"
+      ],
+      "answer": "ho",
+      "explanation": "ほ는 'ho'로 읽어요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l6-ho-pick",
+      "type": "choice",
+      "prompt": "'ho'로 읽는 글자를 고르세요",
+      "choices": [
+        "は",
+        "ひ",
+        "ふ",
+        "ほ"
+      ],
+      "answer": "ほ",
+      "explanation": "'ho'는 ほ예요.",
+      "lessonId": "ja-l6"
+    },
+    {
+      "id": "ja-l7-g1",
+      "type": "choice",
+      "prompt": "이 인사말의 뜻은?",
+      "sentence": "おはよう ございます",
+      "choices": [
+        "좋은 아침이에요 (아침 인사)",
+        "안녕하세요 (낮 인사)",
+        "안녕하세요 (저녁 인사)",
+        "감사합니다"
+      ],
+      "answer": "좋은 아침이에요 (아침 인사)",
+      "explanation": "おはよう ございます: 좋은 아침이에요 (아침 인사)",
+      "lessonId": "ja-l7"
+    },
+    {
+      "id": "ja-l7-g2",
+      "type": "choice",
+      "prompt": "이 인사말의 뜻은?",
+      "sentence": "こんにちは",
+      "choices": [
+        "안녕하세요 (저녁 인사)",
+        "감사합니다",
+        "실례합니다 / 죄송합니다",
+        "안녕하세요 (낮 인사)"
+      ],
+      "answer": "안녕하세요 (낮 인사)",
+      "explanation": "こんにちは: 안녕하세요 (낮 인사)",
+      "lessonId": "ja-l7"
+    },
+    {
+      "id": "ja-l7-g3",
+      "type": "choice",
+      "prompt": "이 인사말의 뜻은?",
+      "sentence": "こんばんは",
+      "choices": [
+        "실례합니다 / 죄송합니다",
+        "처음 뵙겠습니다",
+        "안녕하세요 (저녁 인사)",
+        "감사합니다"
+      ],
+      "answer": "안녕하세요 (저녁 인사)",
+      "explanation": "こんばんは: 안녕하세요 (저녁 인사)",
+      "lessonId": "ja-l7"
+    },
+    {
+      "id": "ja-l7-g4",
+      "type": "choice",
+      "prompt": "이 인사말의 뜻은?",
+      "sentence": "ありがとう ございます",
+      "choices": [
+        "좋은 아침이에요 (아침 인사)",
+        "감사합니다",
+        "실례합니다 / 죄송합니다",
+        "처음 뵙겠습니다"
+      ],
+      "answer": "감사합니다",
+      "explanation": "ありがとう ございます: 감사합니다",
+      "lessonId": "ja-l7"
+    },
+    {
+      "id": "ja-l7-g5",
+      "type": "choice",
+      "prompt": "이 인사말의 뜻은?",
+      "sentence": "すみません",
+      "choices": [
+        "실례합니다 / 죄송합니다",
+        "처음 뵙겠습니다",
+        "좋은 아침이에요 (아침 인사)",
+        "안녕하세요 (낮 인사)"
+      ],
+      "answer": "실례합니다 / 죄송합니다",
+      "explanation": "すみません: 실례합니다 / 죄송합니다",
+      "lessonId": "ja-l7"
+    },
+    {
+      "id": "ja-l7-g6",
+      "type": "choice",
+      "prompt": "이 인사말의 뜻은?",
+      "sentence": "はじめまして",
+      "choices": [
+        "좋은 아침이에요 (아침 인사)",
+        "안녕하세요 (낮 인사)",
+        "안녕하세요 (저녁 인사)",
+        "처음 뵙겠습니다"
+      ],
+      "answer": "처음 뵙겠습니다",
+      "explanation": "はじめまして: 처음 뵙겠습니다",
+      "lessonId": "ja-l7"
+    },
+    {
+      "id": "ja-l8-f1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "はじめまして。よろしく ___ します。",
+      "choices": [
+        "おねがい",
+        "ありがとう",
+        "すみません",
+        "こんにちは"
+      ],
+      "answer": "おねがい",
+      "explanation": "よろしく おねがいします: 잘 부탁드립니다.",
+      "lessonId": "ja-l8"
+    },
+    {
+      "id": "ja-l8-f2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "ありがとう ___。",
+      "choices": [
+        "ございます",
+        "します",
+        "です",
+        "ください"
+      ],
+      "answer": "ございます",
+      "explanation": "ありがとう ございます: 감사합니다 (정중한 표현).",
+      "lessonId": "ja-l8"
+    },
+    {
+      "id": "ja-l8-f3",
+      "type": "choice",
+      "prompt": "'저는 (이름)입니다'를 일본어로 말할 때 알맞은 것은?",
+      "choices": [
+        "わたしは ___ です。",
+        "わたしが ___ ます。",
+        "わたしを ___ です。",
+        "わたしに ___ ます。"
+      ],
+      "answer": "わたしは ___ です。",
+      "explanation": "わたしは ○○ です: 저는 ○○입니다.",
+      "lessonId": "ja-l8"
+    },
+    {
+      "id": "ja-l8-w1",
+      "type": "write",
+      "prompt": "일본어로 자기소개를 써 보세요 (히라가나)",
+      "sentence": "처음 뵙겠습니다. 저는 (이름)입니다. 잘 부탁드립니다.",
+      "modelAnswer": "はじめまして。わたしは ○○ です。よろしく おねがいします。",
+      "checklist": [
+        "はじめまして 로 시작했나요?",
+        "わたしは ○○ です 형태인가요?",
+        "よろしく おねがいします 로 끝냈나요?"
+      ],
+      "lessonId": "ja-l8"
+    }
+  ]
+}
