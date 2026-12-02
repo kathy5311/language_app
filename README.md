@@ -7,21 +7,27 @@
 - 매일 10문제 퀴즈 (틀린 문제는 1·3·7일 뒤 다시 출제)
 - 원하는 요일·시각에 학습 알람
 - 일본어: 히라가나부터 시작하는 단계별 커리큘럼
-- 영어: 링글 복습 리포트에서 약점을 뽑아 맞춤 퀴즈 생성
+- 영어: 링글 복습 리포트에서 튜터 수정 문장과 반복 실수를 뽑아 맞춤 퀴즈 생성
+
+## 비용 원칙: 추가 지출 0원
+- Claude API를 쓰지 않아요. 퀴즈는 Claude 프로젝트 세션(Pro 구독)이 미리 만들어 `content/packs/`에 PR로 올려요.
+- 서버는 무료 요금제 호스팅, 앱은 APK 직접 설치로 배포해요.
 
 ## 구조
 | 폴더 | 내용 | 기술 |
 | --- | --- | --- |
 | `android/` | Android 앱 | Kotlin, Jetpack Compose, MVVM, Hilt, Room |
-| `server/` | 백엔드 API | Python, FastAPI, PostgreSQL, Claude API, Playwright |
+| `server/` | 백엔드 API (퀴즈 묶음 전달, 진도 백업) | Python, FastAPI, SQLite |
+| `content/packs/` | Claude가 미리 만든 퀴즈 묶음 (JSON) | |
 | `docs/` | 설계 문서 | |
 
 ## 진행 단계
 1. 설계와 디자인 시안 ✅
 2. Android 앱 MVP (서버 없이 로컬 동작)
-3. FastAPI 백엔드와 링글 자동 수집
+3. FastAPI 백엔드와 링글 기반 퀴즈 묶음
 4. 보안과 배포
 
 ## 보안 원칙
-- API 키, 링글 로그인 정보, `.env` 파일은 절대 커밋하지 않아요 (`.gitignore` 참고).
+- 토큰, `.env` 파일은 절대 커밋하지 않아요 (`.gitignore` 참고).
+- 링글 비밀번호는 어디에도 저장하지 않아요. 링글은 퀴즈를 만들 때마다 동의를 받고 읽기만 해요.
 - 비밀 정보는 서버에만 두고 앱에는 넣지 않아요.
