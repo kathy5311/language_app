@@ -1,0 +1,41 @@
+# ---- 비밀 정보 (절대 커밋 금지) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+secrets/
+google-services.json
+local.properties
+
+# ---- Android / Gradle ----
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+.idea/
+*.iml
+.kotlin/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- 링글 수집기 세션 ----
+playwright/.auth/
+storage_state*.json
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
