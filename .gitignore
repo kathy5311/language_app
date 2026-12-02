@@ -39,3 +39,6 @@ storage_state*.json
 # ---- OS ----
 .DS_Store
 Thumbs.db
+
+# ---- Gradle wrapper jar는 커밋해요 ----
+!android/gradle/wrapper/gradle-wrapper.jar
