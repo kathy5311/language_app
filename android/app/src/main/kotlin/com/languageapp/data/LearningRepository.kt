@@ -82,6 +82,17 @@ class LearningRepository(
         DailyQuizBuilder.build(items, states, todayEpochDay(), lessonOrder = lessonOrder)
     }
 
+    /** 약점 하나(영어) 또는 레슨 하나(일본어)의 문제만 모아 풀어요. */
+    suspend fun buildFocusedQuiz(language: Language, weaknessId: String?, lessonId: String?): List<QuizItem> =
+        withContext(Dispatchers.IO) {
+            bundledImport.await()
+            val items = packDao.getByLanguage(language.code).mapNotNull { parse(it.json) }
+                .flatMap { it.items }
+                .filter { (weaknessId == null || it.weaknessId == weaknessId) && (lessonId == null || it.lessonId == lessonId) }
+            val states = stateDao.getAll().associate { it.itemId to it.toModel() }
+            DailyQuizBuilder.buildFocused(items, states, todayEpochDay())
+        }
+
     suspend fun recordAnswer(item: QuizItem, language: Language, correct: Boolean) = withContext(Dispatchers.IO) {
         val day = todayEpochDay()
         val current = stateDao.get(item.id)?.toModel() ?: ReviewState(item.id)

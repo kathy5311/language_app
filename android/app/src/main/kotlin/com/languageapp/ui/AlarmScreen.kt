@@ -28,7 +28,8 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -54,7 +55,7 @@ import com.languageapp.core.model.Reminder
 import com.languageapp.ui.theme.AppColors
 
 @Composable
-fun AlarmScreen(viewModel: AlarmViewModel, onBack: () -> Unit) {
+fun AlarmScreen(viewModel: AlarmViewModel) {
     val reminders by viewModel.reminders.collectAsStateWithLifecycle()
     val context = LocalContext.current
     var editing by remember { mutableStateOf(false) }
@@ -69,7 +70,7 @@ fun AlarmScreen(viewModel: AlarmViewModel, onBack: () -> Unit) {
     }
 
     Column(modifier = Modifier.fillMaxSize().background(AppColors.Background)) {
-        TopBar("학습 알람", "알림을 누르면 그 언어의 오늘의 퀴즈가 바로 열려요", onBack)
+        TopBar("학습 알람", "알림을 누르면 그 언어의 오늘의 퀴즈가 바로 열려요")
 
         LazyColumn(
             modifier = Modifier.weight(1f),
@@ -98,7 +99,7 @@ fun AlarmScreen(viewModel: AlarmViewModel, onBack: () -> Unit) {
                 }
             }
             if (reminders.isEmpty()) {
-                item { Text("아직 알람이 없어요. 아래에서 추가해 보세요.", color = AppColors.Muted) }
+                item { EmptyNote("아직 알람이 없어요", "공부할 시간을 정해 두면 그 시간에 알림이 와요.\n알림을 누르면 바로 퀴즈가 열려요.", Modifier.padding(top = 40.dp)) }
             }
             items(reminders, key = { it.id }) { r ->
                 ReminderCard(
@@ -109,11 +110,12 @@ fun AlarmScreen(viewModel: AlarmViewModel, onBack: () -> Unit) {
             }
         }
 
-        OutlinedButton(
+        Button(
             onClick = { editing = true },
-            modifier = Modifier.fillMaxWidth().padding(20.dp).height(52.dp),
+            modifier = Modifier.fillMaxWidth().padding(20.dp).height(54.dp),
             shape = RoundedCornerShape(14.dp),
-        ) { Text("+ 알람 추가", fontSize = 15.sp, fontWeight = FontWeight.Bold) }
+            colors = ButtonDefaults.buttonColors(containerColor = AppColors.Ink),
+        ) { Text("+ 알람 추가", fontSize = 16.sp, fontWeight = FontWeight.Bold) }
     }
 
     if (editing) {
@@ -195,10 +197,4 @@ private fun AddReminderDialog(
         confirmButton = { TextButton(onClick = { onSave(time.hour, time.minute, days, language) }) { Text("저장") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("취소") } },
     )
-}
-
-private fun formatTime(hour: Int, minute: Int): String {
-    val ampm = if (hour < 12) "오전" else "오후"
-    val h = if (hour % 12 == 0) 12 else hour % 12
-    return "$ampm $h:${minute.toString().padStart(2, '0')}"
 }

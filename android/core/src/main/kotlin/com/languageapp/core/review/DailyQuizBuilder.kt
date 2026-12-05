@@ -50,6 +50,24 @@ object DailyQuizBuilder {
     }
 
     /**
+     * 집중 연습: 약점 하나나 레슨 하나의 문제만 골라 풀 때 써요.
+     * 복습할 날이 된 문제 → 아직 안 푼 문제(id 순) → 날짜가 안 된 문제(많이 틀린 순) 순서로 채워요.
+     * 오늘의 퀴즈와 달리 날짜가 안 된 문제도 넣어서, 버튼을 누르면 언제나 풀 문제가 있어요.
+     */
+    fun buildFocused(
+        items: List<QuizItem>,
+        states: Map<String, ReviewState>,
+        todayEpochDay: Long,
+        size: Int = Config().size,
+    ): List<QuizItem> {
+        val stateOf = { item: QuizItem -> states[item.id] ?: ReviewState(item.id) }
+        val (fresh, seen) = items.distinctBy { it.id }.partition { stateOf(it).isNew }
+        val (due, later) = seen.partition { stateOf(it).dueEpochDay <= todayEpochDay }
+        val byWrong = compareByDescending<QuizItem> { stateOf(it).wrongCount }.thenBy { stateOf(it).dueEpochDay }.thenBy { it.id }
+        return (due.sortedWith(byWrong) + fresh.sortedBy { it.id } + later.sortedWith(byWrong)).take(size)
+    }
+
+    /**
      * 약점별 가중치: 그 약점에 속한 문제들을 틀린 횟수가 많을수록 커져요. (최소 1)
      */
     fun weaknessWeights(items: List<QuizItem>, states: Map<String, ReviewState>): Map<String, Int> =

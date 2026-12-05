@@ -19,7 +19,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -28,23 +27,21 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.languageapp.ui.theme.AppColors
 
+/** 일본어 학습 경로 (듀오링고처럼 유닛을 위에서 아래로) */
 @Composable
-fun PathScreen(viewModel: PathViewModel, onBack: () -> Unit, onContinue: () -> Unit) {
-    val units by viewModel.units.collectAsStateWithLifecycle()
-    val done = units.count { it.status == UnitStatus.DONE }
-
-    Column(modifier = Modifier.fillMaxSize().background(AppColors.Background)) {
-        TopBar("일본어 학습 경로", "${units.size}개 유닛 중 ${done}개 완료", onBack)
-        LazyColumn(
-            modifier = Modifier.fillMaxSize(),
-            contentPadding = androidx.compose.foundation.layout.PaddingValues(20.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            items(units, key = { it.unit.id }) { row -> UnitCard(row, onContinue) }
-        }
+fun PathContent(units: List<UnitRow>, onContinue: (QuizFocus) -> Unit, modifier: Modifier = Modifier) {
+    if (units.isEmpty()) {
+        EmptyNote("아직 일본어 레슨이 없어요", "레슨 묶음이 추가되면 여기에 유닛이 나와요.", modifier)
+        return
+    }
+    LazyColumn(
+        modifier = modifier.fillMaxSize(),
+        contentPadding = androidx.compose.foundation.layout.PaddingValues(20.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        items(units, key = { it.unit.id }) { row -> UnitCard(row) { onContinue(QuizFocus(lessonId = row.currentLessonId)) } }
     }
 }
 

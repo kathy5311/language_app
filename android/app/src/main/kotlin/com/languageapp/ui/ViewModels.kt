@@ -35,8 +35,8 @@ object AppViewModels {
         }
     }
 
-    fun quizFactory(language: Language) = viewModelFactory {
-        initializer { QuizViewModel(repo(), language) }
+    fun quizFactory(language: Language, focus: QuizFocus? = null) = viewModelFactory {
+        initializer { QuizViewModel(repo(), language, focus) }
     }
 
     private fun androidx.lifecycle.viewmodel.CreationExtras.repo(): LearningRepository =
@@ -88,6 +88,9 @@ fun lessonProgress(
 
 // ---------------- 퀴즈 ----------------
 
+/** 오늘의 퀴즈 대신 약점 하나(영어)나 레슨 하나(일본어)만 연습할 때 */
+data class QuizFocus(val weaknessId: String? = null, val lessonId: String? = null)
+
 data class QuizUiState(
     val loading: Boolean = true,
     val items: List<QuizItem> = emptyList(),
@@ -105,13 +108,18 @@ data class QuizUiState(
 class QuizViewModel(
     private val repo: LearningRepository,
     val language: Language,
+    val focus: QuizFocus? = null,
 ) : ViewModel() {
     private val _state = MutableStateFlow(QuizUiState())
     val state: StateFlow<QuizUiState> = _state.asStateFlow()
 
     init {
         viewModelScope.launch {
-            val items = repo.buildTodayQuiz(language)
+            val items = if (focus == null) {
+                repo.buildTodayQuiz(language)
+            } else {
+                repo.buildFocusedQuiz(language, focus.weaknessId, focus.lessonId)
+            }
             _state.value = QuizUiState(loading = false, items = items)
         }
     }
@@ -157,7 +165,13 @@ class QuizViewModel(
 
 enum class UnitStatus { DONE, CURRENT, LOCKED }
 
-data class UnitRow(val unit: CourseUnit, val status: UnitStatus, val progress: Double, val currentLesson: String?)
+data class UnitRow(
+    val unit: CourseUnit,
+    val status: UnitStatus,
+    val progress: Double,
+    val currentLesson: String?,
+    val currentLessonId: String?,
+)
 
 class PathViewModel(repo: LearningRepository) : ViewModel() {
     val units: StateFlow<List<UnitRow>> = combine(repo.observePacks(Language.JA), repo.observeStates()) { packs, states ->
@@ -171,7 +185,8 @@ class PathViewModel(repo: LearningRepository) : ViewModel() {
                 !foundCurrent -> UnitStatus.CURRENT.also { foundCurrent = true }
                 else -> UnitStatus.LOCKED
             }
-            UnitRow(unit, status, progress, perLesson.firstOrNull { it.second < 1.0 }?.first?.title)
+            val next = perLesson.firstOrNull { it.second < 1.0 }?.first
+            UnitRow(unit, status, progress, next?.title, next?.id)
         }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 }

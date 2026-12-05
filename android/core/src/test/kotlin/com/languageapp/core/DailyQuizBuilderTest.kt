@@ -79,4 +79,22 @@ class DailyQuizBuilderTest {
         }
         assertTrue("hard=$hard, easy=$easy", hard > easy * 2)
     }
+
+    @Test
+    fun `집중 연습은 복습할 문제, 새 문제, 나머지 순서로 채워요`() {
+        val items = listOf(item("later"), item("new2"), item("due"), item("new1"), item("later2"))
+        val states = mapOf(
+            "due" to ReviewState("due", box = 1, dueEpochDay = today - 1),
+            "later" to ReviewState("later", box = 3, dueEpochDay = today + 4, wrongCount = 0),
+            "later2" to ReviewState("later2", box = 2, dueEpochDay = today + 2, wrongCount = 2),
+        )
+        val quiz = DailyQuizBuilder.buildFocused(items, states, today)
+        assertEquals(listOf("due", "new1", "new2", "later2", "later"), quiz.map { it.id })
+    }
+
+    @Test
+    fun `집중 연습도 정해진 개수까지만 나와요`() {
+        val items = (1..15).map { item("q%02d".format(it)) }
+        assertEquals(10, DailyQuizBuilder.buildFocused(items, emptyMap(), today).size)
+    }
 }
