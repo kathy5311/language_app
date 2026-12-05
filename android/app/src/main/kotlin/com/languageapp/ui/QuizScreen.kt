@@ -1,5 +1,6 @@
 package com.languageapp.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -17,6 +18,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -25,8 +27,12 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -44,6 +50,21 @@ import com.languageapp.ui.theme.AppColors
 fun QuizScreen(viewModel: QuizViewModel, onClose: () -> Unit) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val accent = AppColors.accent(viewModel.language)
+    var confirmExit by remember { mutableStateOf(false) }
+    // 풀던 중에 나가려 하면 한 번 물어봐요. (푼 문제는 이미 저장돼 있어요)
+    val inProgress = !state.loading && !state.finished && state.items.isNotEmpty() && (state.index > 0 || state.checked)
+    val requestClose: () -> Unit = { if (inProgress) { confirmExit = true } else { onClose() } }
+    BackHandler(enabled = inProgress) { confirmExit = true }
+
+    if (confirmExit) {
+        AlertDialog(
+            onDismissRequest = { confirmExit = false },
+            title = { Text("그만 풀까요?") },
+            text = { Text("지금까지 푼 ${state.results.size}문제는 저장돼요. 남은 문제는 다음에 다시 나와요.") },
+            confirmButton = { TextButton(onClick = { confirmExit = false; onClose() }) { Text("그만하기") } },
+            dismissButton = { TextButton(onClick = { confirmExit = false }) { Text("계속 풀기") } },
+        )
+    }
 
     Column(modifier = Modifier.fillMaxSize().background(AppColors.Surface)) {
         // 상단: 닫기 + 진행 막대
@@ -52,7 +73,7 @@ fun QuizScreen(viewModel: QuizViewModel, onClose: () -> Unit) {
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            IconButton(onClick = onClose) { Icon(Icons.Filled.Close, contentDescription = "닫기", tint = AppColors.Ink) }
+            IconButton(onClick = requestClose) { Icon(Icons.Filled.Close, contentDescription = "닫기", tint = AppColors.Ink) }
             val total = state.items.size.coerceAtLeast(1)
             ProgressBar(
                 progress = state.index.toFloat() / total,
@@ -68,7 +89,7 @@ fun QuizScreen(viewModel: QuizViewModel, onClose: () -> Unit) {
         when {
             state.loading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator(color = accent) }
             state.items.isEmpty() -> EmptyQuiz(onClose)
-            state.finished -> QuizResult(state.results, accent, onClose)
+            state.finished -> QuizResult(state, accent, onClose)
             else -> QuestionBody(state, accent, viewModel)
         }
     }
@@ -87,6 +108,7 @@ private fun QuestionBody(state: QuizUiState, accent: Color, vm: QuizViewModel) {
         ) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Chip(typeLabel(item.type), AppColors.tint(vm.language), accent)
+                if (vm.focus != null) Chip("집중 연습", Color(0xFFEEF0F3), Color(0xFF3B414C))
             }
             Text(item.prompt, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = AppColors.Ink)
             item.sentence?.let {
@@ -215,17 +237,60 @@ private fun PrimaryButton(text: String, color: Color, enabled: Boolean = true, o
 }
 
 @Composable
-private fun QuizResult(results: List<Boolean>, accent: Color, onClose: () -> Unit) {
+private fun QuizResult(state: QuizUiState, accent: Color, onClose: () -> Unit) {
+    val results = state.results
     val correct = results.count { it }
-    Column(
-        modifier = Modifier.fillMaxSize().padding(24.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Text("오늘의 퀴즈 완료", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = AppColors.Ink)
-        Text("${results.size}문제 중 ${correct}문제 정답", fontSize = 18.sp, color = AppColors.Muted)
-        Text("틀린 문제는 내일 다시 나와요.", fontSize = 15.sp, color = AppColors.Muted)
-        PrimaryButton("홈으로", accent, onClick = onClose)
+    val wrongItems = state.items.filterIndexed { i, _ -> results.getOrNull(i) == false }
+    Column(modifier = Modifier.fillMaxSize()) {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .verticalScroll(rememberScrollState())
+                .padding(24.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text(if (wrongItems.isEmpty()) "완벽해요!" else "수고했어요!", fontSize = 26.sp, fontWeight = FontWeight.Bold, color = AppColors.Ink)
+            Text(
+                "$correct / ${results.size}",
+                fontSize = 48.sp,
+                fontWeight = FontWeight.Bold,
+                color = accent,
+            )
+            Text("문제 맞혔어요", fontSize = 15.sp, color = AppColors.Muted)
+            if (wrongItems.isNotEmpty()) {
+                Text(
+                    "틀린 문제 다시 보기",
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = AppColors.Ink,
+                    modifier = Modifier.fillMaxWidth().padding(top = 16.dp),
+                )
+                wrongItems.forEach { item ->
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(AppColors.Background)
+                            .padding(14.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp),
+                    ) {
+                        Text(item.sentence ?: item.prompt, fontSize = 15.sp, color = AppColors.Ink)
+                        Text(
+                            "정답: ${if (item.type == QuizType.WRITE) item.modelAnswer.orEmpty() else item.answer}",
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = Color(0xFF1F6B44),
+                        )
+                        if (item.explanation.isNotBlank()) Text(item.explanation, fontSize = 13.sp, color = AppColors.Muted)
+                    }
+                }
+                Text("틀린 문제는 내일 다시 나와요.", fontSize = 13.sp, color = AppColors.Muted, modifier = Modifier.padding(top = 4.dp))
+            }
+        }
+        Box(modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 28.dp)) {
+            PrimaryButton("완료", accent, onClick = onClose)
+        }
     }
 }
 
