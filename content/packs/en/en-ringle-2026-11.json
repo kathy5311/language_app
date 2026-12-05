@@ -1,0 +1,953 @@
+{
+  "id": "en-ringle-2026-11",
+  "language": "en",
+  "title": "링글 11월 복습 (7개 수업 + 수업 노트)",
+  "createdAt": "2026-12-05",
+  "source": "ringle-reports-2026-11",
+  "weaknesses": [
+    {
+      "id": "r-the-industry",
+      "category": "grammar",
+      "title": "산업 이름 앞에는 the: in the aerospace industry",
+      "wrong": "I'm a software engineer in aerospace industry.",
+      "right": "I'm a software engineer in the aerospace industry.",
+      "count": 6
+    },
+    {
+      "id": "r-a-noun",
+      "category": "grammar",
+      "title": "셀 수 있는 단수 명사 앞 a/an (code는 a 없이)",
+      "wrong": "I can't find finance teacher easily. / I'm making a code for missiles.",
+      "right": "I can't find a finance teacher easily. / I'm writing code for missiles.",
+      "count": 9
+    },
+    {
+      "id": "r-the-of",
+      "category": "grammar",
+      "title": "of로 한정되는 명사 앞 the: the lack of / the growth of",
+      "wrong": "Governments have to handle lack of grid infrastructure.",
+      "right": "Governments have to handle the lack of grid infrastructure.",
+      "count": 8
+    },
+    {
+      "id": "r-plural",
+      "category": "grammar",
+      "title": "일반적인 것을 말할 때는 복수: security issues, skills, jobs",
+      "wrong": "I can't use AI at work because of security issue.",
+      "right": "I can't use AI at work because of security issues.",
+      "count": 15
+    },
+    {
+      "id": "r-infra",
+      "category": "grammar",
+      "title": "infrastructure는 셀 수 없는 명사 (infrastructures X)",
+      "wrong": "Governments have to build these infrastructures.",
+      "right": "Governments have to build this infrastructure.",
+      "count": 4
+    },
+    {
+      "id": "r-most",
+      "category": "grammar",
+      "title": "most people / most Koreans (most of X)",
+      "wrong": "Most of Koreans are worried about their jobs.",
+      "right": "Most Koreans are worried about their jobs.",
+      "count": 5
+    },
+    {
+      "id": "r-verb-prep",
+      "category": "grammar",
+      "title": "동사 뒤 전치사: prepare for, let go of, discuss (about X)",
+      "wrong": "So I prepared the future. / I want to discuss about AI.",
+      "right": "I'm preparing for the future. / I want to discuss AI.",
+      "count": 10
+    },
+    {
+      "id": "r-for-ing",
+      "category": "grammar",
+      "title": "important/helpful for -ing, solved by -ing",
+      "wrong": "Electricity has become more important to develop AI.",
+      "right": "Electricity has become more important for developing AI.",
+      "count": 9
+    },
+    {
+      "id": "r-cant",
+      "category": "grammar",
+      "title": "지금 못 하는 건 can't (couldn't는 과거·가정)",
+      "wrong": "Honestly, my workplace couldn't use AI because of security issues.",
+      "right": "Honestly, my workplace can't use AI because of security issues.",
+      "count": 6
+    },
+    {
+      "id": "r-sv",
+      "category": "grammar",
+      "title": "주어-동사 수일치: my friend thinks / China and the US are",
+      "wrong": "My friend think. / That industry have very strict security policies.",
+      "right": "My friend thinks. / That industry has very strict security policies.",
+      "count": 13
+    },
+    {
+      "id": "r-scared",
+      "category": "vocabulary",
+      "title": "내가 무서운 건 scared, 대상이 무서운 건 scary",
+      "wrong": "I'm really scary about that.",
+      "right": "I'm really scared about that.",
+      "count": 2
+    },
+    {
+      "id": "r-transition",
+      "category": "expression",
+      "title": "연결어로 흐름 만들기: In general, Typically, However, For example, Additionally",
+      "wrong": "Most Koreans are worried about their jobs. We use a lot of AI in our daily lives.",
+      "right": "In general, most Koreans are worried about their jobs. Typically, we use AI daily.",
+      "count": 3
+    },
+    {
+      "id": "r-vocab-tutor",
+      "category": "vocabulary",
+      "title": "튜터 추천 어휘: strict(엄격한), wary(조심하는)",
+      "wrong": "I'm working at military industry which has a very critical standard of security.",
+      "right": "I work in the military industry, which has very strict security standards.",
+      "count": 2
+    },
+    {
+      "id": "r-note-vocab",
+      "category": "vocabulary",
+      "title": "수업 노트 어휘: boom(동사), wealth inequality, subsidies",
+      "wrong": "Semiconductor industry is very boom in Korea. / the gap of money power",
+      "right": "The semiconductor industry is booming in Korea. / wealth inequality",
+      "count": 4
+    },
+    {
+      "id": "r-note-formal",
+      "category": "expression",
+      "title": "격식 있게: I disagree / going to / In the coming days",
+      "wrong": "No, I don't think so. These days things gonna be changed.",
+      "right": "I disagree. In the coming days, things are going to be different.",
+      "count": 3
+    },
+    {
+      "id": "r-note-phrase",
+      "category": "expression",
+      "title": "튜터가 다듬은 표현: go through, no longer, when it comes to",
+      "wrong": "When the warning comes like the files system is overflowing, then I delete the useless email.",
+      "right": "When I get a warning that my email storage is almost full, I go through and delete the ones I no longer need.",
+      "count": 4
+    },
+    {
+      "id": "r-afraid-of",
+      "category": "grammar",
+      "title": "afraid of AI taking my job / is already good at (부사 위치)",
+      "wrong": "I'm totally afraid of taking my job because AI already good at people's job.",
+      "right": "I'm afraid of AI taking my job because AI is already good at people's jobs.",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "r-ind-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm a software engineer in ___ aerospace industry.",
+      "choices": [
+        "a",
+        "the",
+        "(없음)",
+        "an"
+      ],
+      "answer": "the",
+      "explanation": "특정 산업 분야를 말할 때는 in the ... industry. 11/1, 11/8, 11/10, 11/25 수업에서 매번 빠졌어요.",
+      "weaknessId": "r-the-industry"
+    },
+    {
+      "id": "r-ind-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "I work at military industry, so I can't use AI at work.",
+      "choices": [
+        "I work in military industry, so I can't use AI at work.",
+        "I work on a military industry, so I can't use AI at work.",
+        "I work in the military industry, so I can't use AI at work.",
+        "I work at the military industry, so I couldn't use AI at work."
+      ],
+      "answer": "I work in the military industry, so I can't use AI at work.",
+      "explanation": "산업은 at이 아니라 in, 그리고 the가 필요해요. (11/17 튜터 교정: at our → in the)",
+      "weaknessId": "r-the-industry"
+    },
+    {
+      "id": "r-ind-3",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "저는 한국 항공우주 산업에서 미사일 코드를 짜는 소프트웨어 엔지니어예요.",
+      "modelAnswer": "I'm a software engineer in the aerospace industry in Korea, and I write code for missiles.",
+      "checklist": [
+        "in the aerospace industry 라고 the를 넣었나요?",
+        "a software engineer 처럼 직업 앞에 a를 넣었나요?",
+        "code 앞에 a를 붙이지 않았나요?"
+      ],
+      "weaknessId": "r-the-industry"
+    },
+    {
+      "id": "r-a-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "AI is very cheap compared to ___ human teacher.",
+      "choices": [
+        "an",
+        "a",
+        "the",
+        "(없음)"
+      ],
+      "answer": "a",
+      "explanation": "human teacher는 셀 수 있는 단수 명사라 a가 필요해요. (11/8)",
+      "weaknessId": "r-a-noun"
+    },
+    {
+      "id": "r-a-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "At the office, I'm writing ___ code for missiles.",
+      "choices": [
+        "(없음)",
+        "a",
+        "an",
+        "the"
+      ],
+      "answer": "(없음)",
+      "explanation": "code(프로그램 코드)는 셀 수 없는 명사라 a를 붙이지 않아요. write code / write some code. (11/8, 11/22)",
+      "weaknessId": "r-a-noun"
+    },
+    {
+      "id": "r-a-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "I use AI as a personal tutor, like finance teacher.",
+      "choices": [
+        "I use AI as a personal tutor, like the finance teachers.",
+        "I use AI as personal tutor, like a finance teacher.",
+        "I use AI as a personal tutor, like a finance teacher.",
+        "I use AI like a personal tutor, as finance teacher."
+      ],
+      "answer": "I use AI as a personal tutor, like a finance teacher.",
+      "explanation": "finance teacher도 단수 명사라 a가 필요해요. (11/22, 11/29 두 번 반복)",
+      "weaknessId": "r-a-noun"
+    },
+    {
+      "id": "r-a-4",
+      "type": "choice",
+      "prompt": "자연스러운 문장을 고르세요",
+      "choices": [
+        "My job is the software engineer.",
+        "My job is software engineer.",
+        "My job is an software engineer.",
+        "My job is a software engineer."
+      ],
+      "answer": "My job is a software engineer.",
+      "explanation": "직업명 앞에는 a/an. (11/17) 더 자연스럽게는 I work as a software engineer.",
+      "weaknessId": "r-a-noun"
+    },
+    {
+      "id": "r-the-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm really worried about ___ growth of AI.",
+      "choices": [
+        "a",
+        "(없음)",
+        "an",
+        "the"
+      ],
+      "answer": "the",
+      "explanation": "뒤에 of AI가 붙어 어떤 성장인지 정해지면 the. (11/29)",
+      "weaknessId": "r-the-of"
+    },
+    {
+      "id": "r-the-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Companies use ___ same amount of electricity.",
+      "choices": [
+        "a",
+        "the",
+        "(없음)",
+        "an"
+      ],
+      "answer": "the",
+      "explanation": "same 앞에는 항상 the: the same. (11/29)",
+      "weaknessId": "r-the-of"
+    },
+    {
+      "id": "r-the-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Infrastructure isn't sufficient to meet demand of electricity.",
+      "choices": [
+        "Infrastructure isn't sufficient to meet demand for the electricity.",
+        "Infrastructure isn't sufficient to meet a demand of electricity.",
+        "Infrastructure aren't sufficient to meet the demand of electricity.",
+        "Infrastructure isn't sufficient to meet the demand for electricity."
+      ],
+      "answer": "Infrastructure isn't sufficient to meet the demand for electricity.",
+      "explanation": "the demand for ~ (~에 대한 수요). of가 아니라 for, 그리고 the. (11/29)",
+      "weaknessId": "r-the-of"
+    },
+    {
+      "id": "r-the-4",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Therefore, cost of electricity is not just cost anymore.",
+      "choices": [
+        "Therefore, the cost of electricity is not just cost anymore.",
+        "Therefore, cost of the electricity is not just the cost anymore.",
+        "Therefore, a cost of electricity is not just cost anymore.",
+        "Therefore, the cost of electricity is not just a cost anymore."
+      ],
+      "answer": "Therefore, the cost of electricity is not just a cost anymore.",
+      "explanation": "the cost of ~ (정해진 것) / just a cost (여러 비용 중 하나). (11/22)",
+      "weaknessId": "r-the-of"
+    },
+    {
+      "id": "r-pl-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I can't use AI at work because of security ___.",
+      "choices": [
+        "issues",
+        "the issue",
+        "an issue",
+        "issue"
+      ],
+      "answer": "issues",
+      "explanation": "보안 문제 전반을 말하니까 복수 issues. 11/8, 11/22(2번), 11/29에 반복됐어요.",
+      "weaknessId": "r-plural"
+    },
+    {
+      "id": "r-pl-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I want to improve my English speaking ___.",
+      "choices": [
+        "skills",
+        "skill",
+        "the skill",
+        "a skill"
+      ],
+      "answer": "skills",
+      "explanation": "말하기 실력은 보통 skills(복수). (11/8, 11/17)",
+      "weaknessId": "r-plural"
+    },
+    {
+      "id": "r-pl-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "So the young generation can't get a job easily.",
+      "choices": [
+        "So the young generations can't gets jobs easily.",
+        "So young generation can't get a job easily.",
+        "So the younger generation can't get jobs easily.",
+        "So the younger generation couldn't get job easily."
+      ],
+      "answer": "So the younger generation can't get jobs easily.",
+      "explanation": "여러 사람이 각자 일자리를 구하는 거라 jobs. the younger generation(젊은 세대). (11/22)",
+      "weaknessId": "r-plural"
+    },
+    {
+      "id": "r-pl-4",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Big company in Silicon Valley has a lot of competition.",
+      "choices": [
+        "A big companies in Silicon Valley have a lot of competition.",
+        "Big company in Silicon Valley have a lot of competition.",
+        "Big companies in Silicon Valley have a lot of competition.",
+        "Big companies in Silicon Valley has a lot of competition."
+      ],
+      "answer": "Big companies in Silicon Valley have a lot of competition.",
+      "explanation": "튜터(Raghad) 코멘트: 회사는 혼자 경쟁할 수 없으니 복수 companies → 동사도 have. (11/25)",
+      "weaknessId": "r-plural"
+    },
+    {
+      "id": "r-inf-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Governments have to build this ___ to deal with the problem.",
+      "choices": [
+        "an infrastructure",
+        "infrastructures",
+        "infrastructure's",
+        "infrastructure"
+      ],
+      "answer": "infrastructure",
+      "explanation": "infrastructure는 셀 수 없어서 s를 붙이지 않고 this/that과 써요. (11/22, 11/29)",
+      "weaknessId": "r-infra"
+    },
+    {
+      "id": "r-inf-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Many local governments are happy about constructing the infrastructures.",
+      "choices": [
+        "Many of local governments are happy about constructing the infrastructures.",
+        "Many local governments are happy for construct the infrastructure.",
+        "Many local government is happy about constructing the infrastructure.",
+        "Many local governments are happy about constructing the infrastructure."
+      ],
+      "answer": "Many local governments are happy about constructing the infrastructure.",
+      "explanation": "infrastructure는 단수형 그대로. (11/22)",
+      "weaknessId": "r-infra"
+    },
+    {
+      "id": "r-most-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "___ Koreans are worried about their jobs.",
+      "choices": [
+        "Almost",
+        "The most",
+        "Most",
+        "Most of"
+      ],
+      "answer": "Most",
+      "explanation": "일반적인 사람들을 말할 땐 most + 명사. most of 뒤에는 the/my 같은 한정사가 와야 해요 (most of the people). (11/1, 11/22, 11/29)",
+      "weaknessId": "r-most"
+    },
+    {
+      "id": "r-most-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "However, most of people feel worried about the boom in semiconductors.",
+      "choices": [
+        "However, most people feel worried about the boom in semiconductors.",
+        "However, most of people feels worried about the boom in semiconductors.",
+        "However, the most people feel worried about the boom in semiconductors.",
+        "However, almost people feel worried about the boom in semiconductors."
+      ],
+      "answer": "However, most people feel worried about the boom in semiconductors.",
+      "explanation": "most people (O) / most of people (X) / almost people (X → almost everyone). (11/22)",
+      "weaknessId": "r-most"
+    },
+    {
+      "id": "r-vp-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm preparing ___ the future.",
+      "choices": [
+        "about",
+        "for",
+        "(없음)",
+        "to"
+      ],
+      "answer": "for",
+      "explanation": "prepare for ~ (~을 준비하다). 튜터(Taylor)가 짚은 부분이에요. (11/10)",
+      "weaknessId": "r-verb-prep"
+    },
+    {
+      "id": "r-vp-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I couldn't let go ___ my research easily.",
+      "choices": [
+        "(없음)",
+        "of",
+        "from",
+        "off"
+      ],
+      "answer": "of",
+      "explanation": "let go of ~ (~을 놓아주다). (11/10)",
+      "weaknessId": "r-verb-prep"
+    },
+    {
+      "id": "r-vp-3",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm still applying ___ jobs.",
+      "choices": [
+        "(없음)",
+        "to",
+        "at",
+        "for"
+      ],
+      "answer": "for",
+      "explanation": "apply for a job/jobs (일자리에 지원하다). (11/1)",
+      "weaknessId": "r-verb-prep"
+    },
+    {
+      "id": "r-vp-4",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "These days I'm interested in AI, so I want to discuss about AI.",
+      "choices": [
+        "These days I'm interested about AI, so I want to discuss about AI.",
+        "These days I'm interested in AI, so I want to discussion AI.",
+        "These days I'm interested in AI, so I want to discuss AI.",
+        "These days I'm interesting in AI, so I want to discuss AI."
+      ],
+      "answer": "These days I'm interested in AI, so I want to discuss AI.",
+      "explanation": "discuss는 바로 목적어. talk about은 OK. (11/29)",
+      "weaknessId": "r-verb-prep"
+    },
+    {
+      "id": "r-vp-5",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Recently I've been England, and I went to there in May.",
+      "choices": [
+        "Recently I've been to England, and I went to there in May.",
+        "Recently I went to England, and I've been there in May.",
+        "Recently I've been to England, and I went there in May.",
+        "Recently I've been England, and I went there in May."
+      ],
+      "answer": "Recently I've been to England, and I went there in May.",
+      "explanation": "have been to + 장소 / there 앞에는 to를 쓰지 않아요. (11/8)",
+      "weaknessId": "r-verb-prep"
+    },
+    {
+      "id": "r-vp-6",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Most Koreans are optimistic ___ AI.",
+      "choices": [
+        "in",
+        "on",
+        "for",
+        "about"
+      ],
+      "answer": "about",
+      "explanation": "optimistic about ~ (~에 대해 낙관적인). (11/1)",
+      "weaknessId": "r-verb-prep"
+    },
+    {
+      "id": "r-fi-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Electricity has become more important for ___ AI.",
+      "choices": [
+        "developing",
+        "develop",
+        "developed",
+        "to develop"
+      ],
+      "answer": "developing",
+      "explanation": "전치사 for 뒤에는 -ing. important for developing. (11/22에서 4번 반복)",
+      "weaknessId": "r-for-ing"
+    },
+    {
+      "id": "r-fi-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "The shortage of electricity can be solved ___ building more power plants.",
+      "choices": [
+        "with",
+        "by",
+        "for",
+        "to"
+      ],
+      "answer": "by",
+      "explanation": "~함으로써 해결된다 = solved by -ing. (11/29)",
+      "weaknessId": "r-for-ing"
+    },
+    {
+      "id": "r-fi-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Building data centers is helpful to develop rural areas.",
+      "choices": [
+        "Building data centers is helpful for developing rural areas.",
+        "Build data centers is helpful for developing rural areas.",
+        "Building data centers is helpful for develop rural areas.",
+        "Building data centers are helpful to developing rural areas."
+      ],
+      "answer": "Building data centers is helpful for developing rural areas.",
+      "explanation": "helpful for -ing. 주어 Building ~은 동명사라 단수 is. (11/22)",
+      "weaknessId": "r-for-ing"
+    },
+    {
+      "id": "r-fi-4",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "AI를 개발하는 데 전기가 점점 더 중요해지고 있어요.",
+      "modelAnswer": "Electricity is becoming more and more important for developing AI.",
+      "checklist": [
+        "important 뒤에 for + -ing를 썼나요?",
+        "electricity 앞에 the를 붙이지 않았나요? (일반적인 전기)"
+      ],
+      "weaknessId": "r-for-ing"
+    },
+    {
+      "id": "r-ct-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Honestly, we ___ use AI at work because of security issues.",
+      "choices": [
+        "couldn't",
+        "didn't can",
+        "can't",
+        "aren't can"
+      ],
+      "answer": "can't",
+      "explanation": "지금도 계속 못 쓰는 상황이면 현재형 can't. couldn't는 과거예요. (11/8, 11/22에서 5번)",
+      "weaknessId": "r-cant"
+    },
+    {
+      "id": "r-ct-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "If I want to learn finance, I couldn't find a finance teacher easily.",
+      "choices": [
+        "If I want to learn finance, I can't finding a finance teacher easily.",
+        "If I want to learn finance, I can't find a finance teacher easily.",
+        "If I wanted to learn finance, I can't found a finance teacher easily.",
+        "If I want to learn finance, I couldn't find finance teacher easily."
+      ],
+      "answer": "If I want to learn finance, I can't find a finance teacher easily.",
+      "explanation": "If I want(현재)와 짝을 맞춰 can't. (11/8)",
+      "weaknessId": "r-cant"
+    },
+    {
+      "id": "r-sv-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "One of my friends always ___ the group chats that have ended.",
+      "choices": [
+        "leaves",
+        "leave",
+        "leaving",
+        "are leaving"
+      ],
+      "answer": "leaves",
+      "explanation": "주어는 One(하나) → 3인칭 단수 leaves. (11/10)",
+      "weaknessId": "r-sv"
+    },
+    {
+      "id": "r-sv-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "As we know, China and the US ___ called G2.",
+      "choices": [
+        "be",
+        "was",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "A and B는 복수 → are. (11/25)",
+      "weaknessId": "r-sv"
+    },
+    {
+      "id": "r-sv-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "That industry have very strict security policies.",
+      "choices": [
+        "That industry has very strict security policies.",
+        "That industries has very strict security policies.",
+        "That industry have very strict security policy.",
+        "That industry having very strict security policies."
+      ],
+      "answer": "That industry has very strict security policies.",
+      "explanation": "industry(단수) → has. (11/29)",
+      "weaknessId": "r-sv"
+    },
+    {
+      "id": "r-sc-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "AI could take my job, so I'm really ___ about that.",
+      "choices": [
+        "scared",
+        "scare",
+        "scary",
+        "scaring"
+      ],
+      "answer": "scared",
+      "explanation": "내가 느끼는 감정은 -ed(scared). AI is scary는 AI가 무섭게 만든다는 뜻. (11/1, 11/25)",
+      "weaknessId": "r-scared"
+    },
+    {
+      "id": "r-sc-2",
+      "type": "choice",
+      "prompt": "자연스러운 문장을 고르세요",
+      "choices": [
+        "Today's AI is as smart as it is scared.",
+        "Today's AI is as smart as it is scary.",
+        "I'm scary of AI.",
+        "AI makes me scary."
+      ],
+      "answer": "Today's AI is as smart as it is scary.",
+      "explanation": "AI(대상)가 무서움을 주는 거라 scary. 나는 scared. (11/1)",
+      "weaknessId": "r-scared"
+    },
+    {
+      "id": "r-tr-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "___, most Koreans are worried about their jobs.",
+      "choices": [
+        "As a result",
+        "In general",
+        "Typically",
+        "Additionally"
+      ],
+      "answer": "In general",
+      "explanation": "일반화할 때 In general. 튜터 Kentrie가 11/1, 11/17, 11/29 세 번 연결어를 권했어요.",
+      "weaknessId": "r-transition"
+    },
+    {
+      "id": "r-tr-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "AI is already great at coding. ___, it doesn't need a salary.",
+      "choices": [
+        "Additionally",
+        "However",
+        "In general",
+        "For example"
+      ],
+      "answer": "Additionally",
+      "explanation": "정보를 더할 때 Additionally. (11/1 튜터 교정)",
+      "weaknessId": "r-transition"
+    },
+    {
+      "id": "r-tr-3",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "어렸을 때 처음으로 정전을 겪었어요. 그 결과 21층까지 계단으로 올라가야 했어요.",
+      "modelAnswer": "When I was a kid, I experienced my first blackout. As a result, I had to take the stairs to the 21st floor.",
+      "checklist": [
+        "When I was a kid로 시간을 먼저 깔았나요?",
+        "As a result 같은 연결어로 원인→결과를 이었나요?",
+        "my first blackout처럼 a/the/my 중 하나를 넣었나요?"
+      ],
+      "weaknessId": "r-transition"
+    },
+    {
+      "id": "r-tr-4",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "보통 저는 동료에게 이름, 부서, 직무를 말해요. 예를 들어 이렇게요.",
+      "modelAnswer": "When introducing myself to a colleague, I typically include my name, office, and job title. For example, I would say...",
+      "checklist": [
+        "Typically / For example 같은 연결어를 썼나요?",
+        "my name, office, and job title처럼 나열을 깔끔하게 했나요?"
+      ],
+      "weaknessId": "r-transition"
+    },
+    {
+      "id": "r-vt-1",
+      "type": "choice",
+      "prompt": "규칙이 '엄격하다'는 뜻으로 알맞은 단어는?",
+      "choices": [
+        "strict",
+        "critical",
+        "hard",
+        "serious"
+      ],
+      "answer": "strict",
+      "explanation": "critical은 '매우 중요한'. 지켜야 하는 규칙이 엄격할 땐 strict. (11/22 Alice)",
+      "weaknessId": "r-vocab-tutor"
+    },
+    {
+      "id": "r-vt-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm ___ about sharing my private information with AI.",
+      "choices": [
+        "scary",
+        "worry",
+        "wary",
+        "careless"
+      ],
+      "answer": "wary",
+      "explanation": "wary = 조심스러운, 경계하는. I'm wary/cautious about ~. (11/8 Tioluwani)",
+      "weaknessId": "r-vocab-tutor"
+    },
+    {
+      "id": "r-nv-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "The semiconductor industry is ___ in Korea.",
+      "choices": [
+        "boom",
+        "a boom",
+        "very boom",
+        "booming"
+      ],
+      "answer": "booming",
+      "explanation": "boom은 동사라 is booming. very hot / popular도 가능. bubble은 '거품'이라 부정적이에요. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nv-2",
+      "type": "choice",
+      "prompt": "'부의 격차가 커지고 있다'를 자연스럽게 말한 것은?",
+      "choices": [
+        "Money power gap is more severe.",
+        "Wealth inequality is getting worse.",
+        "The money gap power is getting worse.",
+        "The gap of money power is getting severe."
+      ],
+      "answer": "Wealth inequality is getting worse.",
+      "explanation": "the gap of money power → wealth inequality. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nv-3",
+      "type": "choice",
+      "prompt": "정부가 지역에 주는 '보상·지원금'으로 알맞은 단어는?",
+      "choices": [
+        "payback",
+        "revenge",
+        "subsidies",
+        "refund"
+      ],
+      "answer": "subsidies",
+      "explanation": "payback은 '앙갚음' 느낌이 있어요. 지원금은 subsidies / grants. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nv-4",
+      "type": "choice",
+      "prompt": "'우리 업계는 보안을 매우 중요하게 여긴다'로 자연스러운 것은?",
+      "choices": [
+        "Our industry takes security very seriously.",
+        "Our industry has a very critical standard of security.",
+        "Our industry makes security very seriously.",
+        "Our industry is security very serious."
+      ],
+      "answer": "Our industry takes security very seriously.",
+      "explanation": "take ~ seriously = ~을 진지하게 여기다. critical은 '중요한'이라 어색해요. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nf-1",
+      "type": "choice",
+      "prompt": "토론에서 반대 의견을 분명하게 시작하는 말은?",
+      "choices": [
+        "No, I don't think so because...",
+        "I disagree because...",
+        "I'm not agree because...",
+        "I disagree about because..."
+      ],
+      "answer": "I disagree because...",
+      "explanation": "I don't think so보다 I disagree가 더 분명하고 격식 있어요. (11/25 수업 노트)",
+      "weaknessId": "r-note-formal"
+    },
+    {
+      "id": "r-nf-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "In the coming days, things are ___ to be different.",
+      "choices": [
+        "gonna",
+        "gone",
+        "go",
+        "going"
+      ],
+      "answer": "going",
+      "explanation": "gonna는 구어(informal), going to는 격식(formal). 튜터가 노트에 따로 적어 줬어요. (11/25)",
+      "weaknessId": "r-note-formal"
+    },
+    {
+      "id": "r-nf-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Many country restrict China's product including AI.",
+      "choices": [
+        "Many countries restrict imports of Chinese products, including AI.",
+        "Many country restricts imports of Chinese product, including AI.",
+        "Many countries restricts China's products including AI.",
+        "Much countries restrict imports of China products, including AI."
+      ],
+      "answer": "Many countries restrict imports of Chinese products, including AI.",
+      "explanation": "many + 복수(countries), China's → Chinese, 수입을 막는 거라 restrict imports of. (11/25 수업 노트)",
+      "weaknessId": "r-note-formal"
+    },
+    {
+      "id": "r-np-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "When my email storage is almost full, I go ___ and delete the ones I no longer need.",
+      "choices": [
+        "out",
+        "over",
+        "through",
+        "in"
+      ],
+      "answer": "through",
+      "explanation": "go through = 하나씩 훑어보다. (11/10 수업 노트)",
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-np-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "One of my friends leaves the group chats once they're no ___ active.",
+      "choices": [
+        "longer",
+        "much",
+        "more",
+        "long"
+      ],
+      "answer": "longer",
+      "explanation": "no longer = 더 이상 ~않다. which is ended 대신 once they're no longer active. (11/10 수업 노트)",
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-np-3",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Korea is too late when it comes ___ contributing to the current AI environment.",
+      "choices": [
+        "to",
+        "for",
+        "of",
+        "in"
+      ],
+      "answer": "to",
+      "explanation": "when it comes to + 명사/-ing = ~에 관해서라면. (11/1 수업 노트)",
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-np-4",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "어느 정도 지나고 나면 이 습관이 제 일을 별로 나아지게 하지 않는다는 걸 깨달았어요.",
+      "modelAnswer": "I realized that this habit wasn't actually improving my work that much after a certain point.",
+      "checklist": [
+        "after a certain point(어느 시점 이후)를 썼나요?",
+        "realized that + 문장 구조로 썼나요?",
+        "improve를 ~ing로 맞게 썼나요?"
+      ],
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-af-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm afraid of ___ my job.",
+      "choices": [
+        "AI take",
+        "AI to take",
+        "taking AI",
+        "AI taking"
+      ],
+      "answer": "AI taking",
+      "explanation": "afraid of + (주체) + -ing: AI가 내 일을 가져가는 것. (11/1 수업 노트)",
+      "weaknessId": "r-afraid-of"
+    },
+    {
+      "id": "r-af-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "AI already is good at people's tasks like coding.",
+      "choices": [
+        "AI is good already at people's tasks like coding.",
+        "AI is already good at people's tasks like coding.",
+        "AI already good at people's tasks like coding.",
+        "Already AI good is at people's tasks like coding."
+      ],
+      "answer": "AI is already good at people's tasks like coding.",
+      "explanation": "already는 be동사 뒤, 일반동사 앞: is already / already know. (11/1 수업 노트)",
+      "weaknessId": "r-afraid-of"
+    }
+  ]
+}
