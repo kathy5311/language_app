@@ -12,8 +12,9 @@
 | 지난 수업 목록 | `/ko/portal/lessons/review?year=YYYY&month=M` | 수업 id 목록 |
 | AI 분석 > Accuracy | `/ko/portal/lessons/review/{id}?type=caf&tab=2` | 문법 유형별 실수 수, 내 문장 → 교정 문장 |
 | 튜터 피드백 | `/ko/portal/lessons/review/{id}?type=1` | 튜터 총평, 고쳐 준 문단과 코멘트 |
+| 수업 노트 | `/ko/portal/lessons/review/{id}?type=3` | 튜터가 문장마다 남긴 교정(주황 줄긋기/추가), 파란 → 대안 표현, 어휘 메모 |
 
-`수업 노트`는 편집 가능한 문서라서 실수로 고치지 않도록 읽지 않아요. 같은 교정이 튜터 피드백에 정리돼 있어요.
+`수업 노트`는 편집 가능한 문서(docs.ringleplus.com, 다른 출처 iframe)라서 코드로 내용을 읽을 수 없어요. 화면을 스크롤하며 스크린샷으로 읽고, 문서 안은 **클릭·입력하지 않아요**(사용자 허용: 읽기만, 수정 금지). 말풍선 코멘트는 클릭해야 열려서 읽지 않아요.
 
 ## 흐름 (Python에 비유하면)
 1. **수집** – `requests.get()` 대신 사용자의 Chrome 탭에서 페이지를 열고 화면 글자를 읽어요. 로그인 세션은 브라우저가 들고 있어서 Claude가 비밀번호를 볼 일이 없어요.

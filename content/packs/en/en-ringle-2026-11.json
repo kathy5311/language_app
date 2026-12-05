@@ -1,7 +1,7 @@
 {
   "id": "en-ringle-2026-11",
   "language": "en",
-  "title": "링글 11월 복습 (7개 수업)",
+  "title": "링글 11월 복습 (7개 수업 + 수업 노트)",
   "createdAt": "2026-12-05",
   "source": "ringle-reports-2026-11",
   "weaknesses": [
@@ -107,6 +107,38 @@
       "title": "튜터 추천 어휘: strict(엄격한), wary(조심하는)",
       "wrong": "I'm working at military industry which has a very critical standard of security.",
       "right": "I work in the military industry, which has very strict security standards.",
+      "count": 2
+    },
+    {
+      "id": "r-note-vocab",
+      "category": "vocabulary",
+      "title": "수업 노트 어휘: boom(동사), wealth inequality, subsidies",
+      "wrong": "Semiconductor industry is very boom in Korea. / the gap of money power",
+      "right": "The semiconductor industry is booming in Korea. / wealth inequality",
+      "count": 4
+    },
+    {
+      "id": "r-note-formal",
+      "category": "expression",
+      "title": "격식 있게: I disagree / going to / In the coming days",
+      "wrong": "No, I don't think so. These days things gonna be changed.",
+      "right": "I disagree. In the coming days, things are going to be different.",
+      "count": 3
+    },
+    {
+      "id": "r-note-phrase",
+      "category": "expression",
+      "title": "튜터가 다듬은 표현: go through, no longer, when it comes to",
+      "wrong": "When the warning comes like the files system is overflowing, then I delete the useless email.",
+      "right": "When I get a warning that my email storage is almost full, I go through and delete the ones I no longer need.",
+      "count": 4
+    },
+    {
+      "id": "r-afraid-of",
+      "category": "grammar",
+      "title": "afraid of AI taking my job / is already good at (부사 위치)",
+      "wrong": "I'm totally afraid of taking my job because AI already good at people's job.",
+      "right": "I'm afraid of AI taking my job because AI is already good at people's jobs.",
       "count": 2
     }
   ],
@@ -727,6 +759,195 @@
       "answer": "wary",
       "explanation": "wary = 조심스러운, 경계하는. I'm wary/cautious about ~. (11/8 Tioluwani)",
       "weaknessId": "r-vocab-tutor"
+    },
+    {
+      "id": "r-nv-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "The semiconductor industry is ___ in Korea.",
+      "choices": [
+        "boom",
+        "a boom",
+        "very boom",
+        "booming"
+      ],
+      "answer": "booming",
+      "explanation": "boom은 동사라 is booming. very hot / popular도 가능. bubble은 '거품'이라 부정적이에요. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nv-2",
+      "type": "choice",
+      "prompt": "'부의 격차가 커지고 있다'를 자연스럽게 말한 것은?",
+      "choices": [
+        "Money power gap is more severe.",
+        "Wealth inequality is getting worse.",
+        "The money gap power is getting worse.",
+        "The gap of money power is getting severe."
+      ],
+      "answer": "Wealth inequality is getting worse.",
+      "explanation": "the gap of money power → wealth inequality. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nv-3",
+      "type": "choice",
+      "prompt": "정부가 지역에 주는 '보상·지원금'으로 알맞은 단어는?",
+      "choices": [
+        "payback",
+        "revenge",
+        "subsidies",
+        "refund"
+      ],
+      "answer": "subsidies",
+      "explanation": "payback은 '앙갚음' 느낌이 있어요. 지원금은 subsidies / grants. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nv-4",
+      "type": "choice",
+      "prompt": "'우리 업계는 보안을 매우 중요하게 여긴다'로 자연스러운 것은?",
+      "choices": [
+        "Our industry takes security very seriously.",
+        "Our industry has a very critical standard of security.",
+        "Our industry makes security very seriously.",
+        "Our industry is security very serious."
+      ],
+      "answer": "Our industry takes security very seriously.",
+      "explanation": "take ~ seriously = ~을 진지하게 여기다. critical은 '중요한'이라 어색해요. (11/22 수업 노트)",
+      "weaknessId": "r-note-vocab"
+    },
+    {
+      "id": "r-nf-1",
+      "type": "choice",
+      "prompt": "토론에서 반대 의견을 분명하게 시작하는 말은?",
+      "choices": [
+        "No, I don't think so because...",
+        "I disagree because...",
+        "I'm not agree because...",
+        "I disagree about because..."
+      ],
+      "answer": "I disagree because...",
+      "explanation": "I don't think so보다 I disagree가 더 분명하고 격식 있어요. (11/25 수업 노트)",
+      "weaknessId": "r-note-formal"
+    },
+    {
+      "id": "r-nf-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "In the coming days, things are ___ to be different.",
+      "choices": [
+        "gonna",
+        "gone",
+        "go",
+        "going"
+      ],
+      "answer": "going",
+      "explanation": "gonna는 구어(informal), going to는 격식(formal). 튜터가 노트에 따로 적어 줬어요. (11/25)",
+      "weaknessId": "r-note-formal"
+    },
+    {
+      "id": "r-nf-3",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "Many country restrict China's product including AI.",
+      "choices": [
+        "Many countries restrict imports of Chinese products, including AI.",
+        "Many country restricts imports of Chinese product, including AI.",
+        "Many countries restricts China's products including AI.",
+        "Much countries restrict imports of China products, including AI."
+      ],
+      "answer": "Many countries restrict imports of Chinese products, including AI.",
+      "explanation": "many + 복수(countries), China's → Chinese, 수입을 막는 거라 restrict imports of. (11/25 수업 노트)",
+      "weaknessId": "r-note-formal"
+    },
+    {
+      "id": "r-np-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "When my email storage is almost full, I go ___ and delete the ones I no longer need.",
+      "choices": [
+        "out",
+        "over",
+        "through",
+        "in"
+      ],
+      "answer": "through",
+      "explanation": "go through = 하나씩 훑어보다. (11/10 수업 노트)",
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-np-2",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "One of my friends leaves the group chats once they're no ___ active.",
+      "choices": [
+        "longer",
+        "much",
+        "more",
+        "long"
+      ],
+      "answer": "longer",
+      "explanation": "no longer = 더 이상 ~않다. which is ended 대신 once they're no longer active. (11/10 수업 노트)",
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-np-3",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "Korea is too late when it comes ___ contributing to the current AI environment.",
+      "choices": [
+        "to",
+        "for",
+        "of",
+        "in"
+      ],
+      "answer": "to",
+      "explanation": "when it comes to + 명사/-ing = ~에 관해서라면. (11/1 수업 노트)",
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-np-4",
+      "type": "write",
+      "prompt": "영어로 말해 보세요 (써 보기)",
+      "sentence": "어느 정도 지나고 나면 이 습관이 제 일을 별로 나아지게 하지 않는다는 걸 깨달았어요.",
+      "modelAnswer": "I realized that this habit wasn't actually improving my work that much after a certain point.",
+      "checklist": [
+        "after a certain point(어느 시점 이후)를 썼나요?",
+        "realized that + 문장 구조로 썼나요?",
+        "improve를 ~ing로 맞게 썼나요?"
+      ],
+      "weaknessId": "r-note-phrase"
+    },
+    {
+      "id": "r-af-1",
+      "type": "fill_blank",
+      "prompt": "빈칸에 알맞은 말을 고르세요",
+      "sentence": "I'm afraid of ___ my job.",
+      "choices": [
+        "AI take",
+        "AI to take",
+        "taking AI",
+        "AI taking"
+      ],
+      "answer": "AI taking",
+      "explanation": "afraid of + (주체) + -ing: AI가 내 일을 가져가는 것. (11/1 수업 노트)",
+      "weaknessId": "r-afraid-of"
+    },
+    {
+      "id": "r-af-2",
+      "type": "fix_sentence",
+      "prompt": "틀린 문장을 바르게 고친 것은?",
+      "sentence": "AI already is good at people's tasks like coding.",
+      "choices": [
+        "AI is good already at people's tasks like coding.",
+        "AI is already good at people's tasks like coding.",
+        "AI already good at people's tasks like coding.",
+        "Already AI good is at people's tasks like coding."
+      ],
+      "answer": "AI is already good at people's tasks like coding.",
+      "explanation": "already는 be동사 뒤, 일반동사 앞: is already / already know. (11/1 수업 노트)",
+      "weaknessId": "r-afraid-of"
     }
   ]
 }

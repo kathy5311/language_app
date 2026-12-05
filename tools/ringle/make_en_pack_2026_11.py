@@ -254,11 +254,78 @@ choice("r-vt-1", w, "규칙이 '엄격하다'는 뜻으로 알맞은 단어는?"
 fill("r-vt-2", w, "I'm ___ about sharing my private information with AI.", ["wary", "worry", "scary", "careless"], "wary",
      "wary = 조심스러운, 경계하는. I'm wary/cautious about ~. (11/8 Tioluwani)")
 
+
+# ---- 수업 노트(Ringle Docs) 튜터 교정에서 추가 ----
+# 14. boom / wealth inequality / subsidies
+w = "r-note-vocab"
+weak(w, "vocabulary", "수업 노트 어휘: boom(동사), wealth inequality, subsidies",
+     "Semiconductor industry is very boom in Korea. / the gap of money power",
+     "The semiconductor industry is booming in Korea. / wealth inequality", 4)
+fill("r-nv-1", w, "The semiconductor industry is ___ in Korea.", ["booming", "very boom", "boom", "a boom"], "booming",
+     "boom은 동사라 is booming. very hot / popular도 가능. bubble은 '거품'이라 부정적이에요. (11/22 수업 노트)")
+choice("r-nv-2", w, "'부의 격차가 커지고 있다'를 자연스럽게 말한 것은?",
+       ["Wealth inequality is getting worse.", "The gap of money power is getting severe.", "Money power gap is more severe.", "The money gap power is getting worse."],
+       "Wealth inequality is getting worse.", "the gap of money power → wealth inequality. (11/22 수업 노트)")
+choice("r-nv-3", w, "정부가 지역에 주는 '보상·지원금'으로 알맞은 단어는?",
+       ["subsidies", "payback", "revenge", "refund"], "subsidies",
+       "payback은 '앙갚음' 느낌이 있어요. 지원금은 subsidies / grants. (11/22 수업 노트)")
+choice("r-nv-4", w, "'우리 업계는 보안을 매우 중요하게 여긴다'로 자연스러운 것은?",
+       ["Our industry takes security very seriously.", "Our industry has a very critical standard of security.", "Our industry is security very serious.", "Our industry makes security very seriously."],
+       "Our industry takes security very seriously.", "take ~ seriously = ~을 진지하게 여기다. critical은 '중요한'이라 어색해요. (11/22 수업 노트)")
+
+# 15. formal vs informal, disagree
+w = "r-note-formal"
+weak(w, "expression", "격식 있게: I disagree / going to / In the coming days",
+     "No, I don't think so. These days things gonna be changed.",
+     "I disagree. In the coming days, things are going to be different.", 3)
+choice("r-nf-1", w, "토론에서 반대 의견을 분명하게 시작하는 말은?",
+       ["I disagree because...", "No, I don't think so because...", "I'm not agree because...", "I disagree about because..."],
+       "I disagree because...", "I don't think so보다 I disagree가 더 분명하고 격식 있어요. (11/25 수업 노트)")
+fill("r-nf-2", w, "In the coming days, things are ___ to be different.", ["going", "gonna", "go", "gone"], "going",
+     "gonna는 구어(informal), going to는 격식(formal). 튜터가 노트에 따로 적어 줬어요. (11/25)")
+fix("r-nf-3", w, "Many country restrict China's product including AI.",
+    ["Many countries restrict imports of Chinese products, including AI.",
+     "Many country restricts imports of Chinese product, including AI.",
+     "Many countries restricts China's products including AI.",
+     "Much countries restrict imports of China products, including AI."],
+    "Many countries restrict imports of Chinese products, including AI.",
+    "many + 복수(countries), China's → Chinese, 수입을 막는 거라 restrict imports of. (11/25 수업 노트)")
+
+# 16. natural phrasing from notes
+w = "r-note-phrase"
+weak(w, "expression", "튜터가 다듬은 표현: go through, no longer, when it comes to",
+     "When the warning comes like the files system is overflowing, then I delete the useless email.",
+     "When I get a warning that my email storage is almost full, I go through and delete the ones I no longer need.", 4)
+fill("r-np-1", w, "When my email storage is almost full, I go ___ and delete the ones I no longer need.", ["through", "over", "in", "out"], "through",
+     "go through = 하나씩 훑어보다. (11/10 수업 노트)")
+fill("r-np-2", w, "One of my friends leaves the group chats once they're no ___ active.", ["longer", "more", "long", "much"], "longer",
+     "no longer = 더 이상 ~않다. which is ended 대신 once they're no longer active. (11/10 수업 노트)")
+fill("r-np-3", w, "Korea is too late when it comes ___ contributing to the current AI environment.", ["to", "for", "in", "of"], "to",
+     "when it comes to + 명사/-ing = ~에 관해서라면. (11/1 수업 노트)")
+write("r-np-4", w, "어느 정도 지나고 나면 이 습관이 제 일을 별로 나아지게 하지 않는다는 걸 깨달았어요.",
+      "I realized that this habit wasn't actually improving my work that much after a certain point.",
+      ["after a certain point(어느 시점 이후)를 썼나요?", "realized that + 문장 구조로 썼나요?", "improve를 ~ing로 맞게 썼나요?"])
+
+# 17. afraid of + noun + -ing, adverb position
+w = "r-afraid-of"
+weak(w, "grammar", "afraid of AI taking my job / is already good at (부사 위치)",
+     "I'm totally afraid of taking my job because AI already good at people's job.",
+     "I'm afraid of AI taking my job because AI is already good at people's jobs.", 2)
+fill("r-af-1", w, "I'm afraid of ___ my job.", ["AI taking", "taking AI", "AI take", "AI to take"], "AI taking",
+     "afraid of + (주체) + -ing: AI가 내 일을 가져가는 것. (11/1 수업 노트)")
+fix("r-af-2", w, "AI already is good at people's tasks like coding.",
+    ["AI is already good at people's tasks like coding.",
+     "AI already good at people's tasks like coding.",
+     "AI is good already at people's tasks like coding.",
+     "Already AI good is at people's tasks like coding."],
+    "AI is already good at people's tasks like coding.",
+    "already는 be동사 뒤, 일반동사 앞: is already / already know. (11/1 수업 노트)")
+
 import random
 for it in I:
     if it["type"] != "write":
         random.Random(it["id"]).shuffle(it["choices"])
-pack = dict(id="en-ringle-2026-11", language="en", title="링글 11월 복습 (7개 수업)", createdAt="2026-12-05",
+pack = dict(id="en-ringle-2026-11", language="en", title="링글 11월 복습 (7개 수업 + 수업 노트)", createdAt="2026-12-05",
             source="ringle-reports-2026-11", weaknesses=W, items=I)
 json.dump(pack, open(sys.argv[1], "w"), ensure_ascii=False, indent=2)
 print(len(W), "weaknesses,", len(I), "items")
