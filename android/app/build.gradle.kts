@@ -17,7 +17,22 @@ android {
         versionName = "0.1.0"
     }
 
+    // 디버그 APK를 항상 같은 키로 서명해요.
+    // CI는 빌드마다 새 디버그 키를 만들기 때문에, 고정하지 않으면 폰에 있는 앱 위에 업데이트가 설치되지 않아요.
+    // 개인용 앱의 개발용 키(비밀번호는 Android 기본값 "android")라 비공개 저장소에 둬요. 스토어 배포용 키는 절대 이렇게 두면 안 돼요.
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = false
         }
