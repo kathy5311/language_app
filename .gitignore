@@ -6,6 +6,8 @@
 *.key
 *.jks
 *.keystore
+# 개인용 앱의 고정 디버그 서명 키 (업데이트 설치용, 배포용 키 아님)
+!android/app/debug.keystore
 secrets/
 google-services.json
 local.properties
